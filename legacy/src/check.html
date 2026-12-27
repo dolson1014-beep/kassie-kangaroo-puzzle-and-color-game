@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="format-detection" content="telephone=no">
+<title>Hoppin' Party: iPad check</title>
+<script>window.KLEGACY_CFG = { page: 'check', ta: [['#pad', 'none', 10000, 1, '']], gaps: [] };</script>
+<script src="lib/legacy-runtime.js"></script>
+<script src="lib/web-animations.min.js"></script>
+<script>window.KLegacy && KLegacy.afterPolyfills && KLegacy.afterPolyfills();</script>
+<style>
+  :root { --ink: #0A3442; --sun: #FFC93C; --coral: #FF6F5B; --grape: #6550E0; --paper: #FFF8EC; --ok: #1F8A4C; --bad: #C0392B; }
+  html { -webkit-text-size-adjust: 100%; background: var(--paper); }
+  body { margin: 0; padding: 18px 16px 40px; font: 500 16px/1.45 Nunito, "Avenir Next", system-ui, sans-serif; color: var(--ink); background: var(--paper); }
+  h1 { margin: 0 0 4px; font: 800 26px/1.15 "Avenir Next", system-ui, sans-serif; }
+  .sub { margin: 0 0 18px; color: #3B5C68; }
+  h2 { margin: 26px 0 8px; font-size: 18px; }
+  .card { max-width: 720px; background: #fff; border-radius: 18px; padding: 14px 16px; box-shadow: 0 2px 0 rgba(10,52,66,.08), 0 0 0 1px rgba(10,52,66,.06); }
+  .row { display: -webkit-flex; display: flex; -webkit-align-items: baseline; align-items: baseline; padding: 7px 0; border-bottom: 1px solid rgba(10,52,66,.07); }
+  .row:last-child { border-bottom: 0; }
+  .row b { -webkit-flex: none; flex: none; width: 26px; }
+  .row span { -webkit-flex: 1; flex: 1; }
+  .row em { font-style: normal; color: #557A86; font-size: 14px; margin-left: 10px; text-align: right; }
+  .y { color: var(--ok); } .n { color: var(--bad); } .i { color: #8A6A10; }
+  .btns { display: -webkit-flex; display: flex; -webkit-flex-wrap: wrap; flex-wrap: wrap; margin: 4px -5px 0; }
+  .btns > * { margin: 5px; }
+  button, .go { -webkit-appearance: none; border: 0; border-radius: 999px; padding: 0 20px; height: 48px; font: 800 17px/48px Nunito, system-ui, sans-serif; color: var(--ink); background: var(--sun); box-shadow: 0 4px 0 #D69A12; text-decoration: none; display: inline-block; }
+  .go.alt, button.alt { background: #E7F3F6; box-shadow: 0 4px 0 #BCD6DD; }
+  #pad { height: 150px; margin-top: 10px; border-radius: 16px; background: repeating-linear-gradient(45deg, #EAF6F9, #EAF6F9 12px, #F6FBFC 12px, #F6FBFC 24px); position: relative; overflow: hidden; touch-action: none; -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; }
+  #pad p { position: absolute; top: 0; right: 0; bottom: 0; left: 0; margin: 0; display: -webkit-flex; display: flex; -webkit-align-items: center; align-items: center; -webkit-justify-content: center; justify-content: center; color: #557A86; font-weight: 700; }
+  #dot { position: absolute; width: 44px; height: 44px; margin: -22px 0 0 -22px; border-radius: 50%; background: var(--coral); opacity: 0; }
+  pre { white-space: pre-wrap; word-break: break-word; font: 13px/1.4 Menlo, monospace; margin: 0; }
+  .small { font-size: 13px; color: #557A86; }
+</style>
+</head>
+<body>
+<h1>iPad check</h1>
+<p class="sub">For grown-ups. This page shows how The Kassie Kangaroo Hoppin' Party runs on this device.</p>
+
+<div class="card" id="facts"></div>
+
+<h2>Try it</h2>
+<div class="card">
+  <div class="btns">
+    <button type="button" id="beep">Play a test sound</button>
+    <button type="button" class="alt" id="anim">Wiggle test</button>
+  </div>
+  <div id="pad"><p id="padMsg">Drag a finger here</p><div id="dot"></div></div>
+  <p class="small" id="padOut">No touches yet.</p>
+</div>
+
+<h2>Problems recorded on this iPad</h2>
+<div class="card"><pre id="log">Checking…</pre>
+  <div class="btns"><button type="button" class="alt" id="clear">Clear the list</button></div>
+</div>
+
+<h2>Back to the games</h2>
+<div class="card"><div class="btns">
+  <a class="go" href="./">Hoppin' Party</a>
+  <a class="go alt" href="collect/#party">Kassie Collects</a>
+  <a class="go alt" href="market/#party">Kassie at the Market</a>
+  <a class="go alt" href="colors/#party">Kassie Colors</a>
+  <a class="go alt" href="garden/#party">Kassie in the Garden</a>
+</div></div>
+
+<script>
+(function () {
+  var K = window.KLegacy || { active: {} };
+  var A = K.active || {};
+  var ua = navigator.userAgent;
+  var m = ua.match(/OS (\d+)_(\d+)(?:_(\d+))? like Mac OS X/);
+  var ios = m ? m[1] + '.' + m[2] + (m[3] ? '.' + m[3] : '') : '';
+  var standalone = !!(navigator.standalone || (window.matchMedia && matchMedia('(display-mode: standalone)').matches));
+  var rows = [];
+  function row(state, text, note) { rows.push('<div class="row"><b class="' + state + '">' + (state === 'y' ? '✓' : state === 'n' ? '✗' : '•') + '</b><span>' + text + '</span>' + (note ? '<em>' + note + '</em>' : '') + '</div>'); }
+  row('i', ios ? 'iOS ' + ios : 'Not an iPhone or iPad', standalone ? 'Home Screen app' : 'in Safari');
+  row('y', 'Compatibility layer loaded', 'version ' + (K.version || '?'));
+  row(A.pointer ? 'y' : 'i', A.pointer ? 'Touch translated for the games' : 'Touch: built in', '');
+  row(A.animate ? 'y' : 'i', A.animate ? 'Animations: added by the compatibility layer' : 'Animations: built in', '');
+  row(A.audioPrefix ? 'y' : 'i', A.audioPrefix ? 'Sound: older Safari sound engine, adapted' : 'Sound: built in', '');
+  var ls = false; try { localStorage.setItem('kassie_check', '1'); ls = localStorage.getItem('kassie_check') === '1'; localStorage.removeItem('kassie_check'); } catch (e) {}
+  row(ls ? 'y' : 'n', ls ? 'Progress can be saved' : 'Progress cannot be saved here (private browsing?)', '');
+  row('serviceWorker' in navigator ? 'y' : 'i', 'serviceWorker' in navigator ? 'Works offline after the first visit' : 'Needs the internet each time', '');
+  row('i', 'Screen ' + screen.width + ' × ' + screen.height + ', sharpness ' + (K.realDPR || window.devicePixelRatio) + 'x', 'games draw at ' + window.devicePixelRatio + 'x');
+  if (!standalone && ios) row('i', 'Tip: tap Share, then “Add to Home Screen” for a full-screen app', '');
+  document.getElementById('facts').innerHTML = rows.join('');
+
+  function showLog() {
+    var a = [];
+    try { a = JSON.parse(localStorage.getItem('kassie_legacy_log') || '[]'); } catch (e) {}
+    document.getElementById('log').textContent = a.length ? a.map(function (x) { return new Date(x.t).toLocaleString() + '  ' + x.p + '\n  ' + x.m; }).join('\n') : 'Nothing so far.';
+  }
+  showLog();
+  document.getElementById('clear').addEventListener('click', function () { try { localStorage.removeItem('kassie_legacy_log'); } catch (e) {} showLog(); });
+
+  var ac = null;
+  document.getElementById('beep').addEventListener('click', function () {
+    var AC = window.AudioContext || window.webkitAudioContext;
+    if (!AC) { this.textContent = 'No sound engine'; return; }
+    if (!ac) ac = new AC();
+    if (K.unlockAudio) K.unlockAudio();
+    if (ac.resume) ac.resume();
+    var t = ac.currentTime;
+    [523.25, 659.25, 783.99].forEach(function (f, i) {
+      var o = ac.createOscillator(), g = ac.createGain();
+      o.type = 'triangle'; o.frequency.value = f;
+      g.gain.setValueAtTime(0.0001, t + i * 0.14); g.gain.exponentialRampToValueAtTime(0.3, t + i * 0.14 + 0.02); g.gain.exponentialRampToValueAtTime(0.0001, t + i * 0.14 + 0.3);
+      o.connect(g); g.connect(ac.destination); o.start(t + i * 0.14); o.stop(t + i * 0.14 + 0.32);
+    });
+    this.textContent = 'Played. Heard it?';
+  });
+  document.getElementById('anim').addEventListener('click', function () {
+    var b = this;
+    try { b.animate([{ transform: 'rotate(0)' }, { transform: 'rotate(-8deg) scale(1.08)', offset: .3 }, { transform: 'rotate(6deg)', offset: .7 }], { duration: 600 }).onfinish = function () { b.textContent = 'Wiggled'; }; }
+    catch (e) { b.textContent = 'Animation failed'; }
+  });
+
+  var pad = document.getElementById('pad'), dot = document.getElementById('dot'), out = document.getElementById('padOut');
+  var n = { down: 0, move: 0, up: 0, cancel: 0 };
+  function show(e) {
+    var r = pad.getBoundingClientRect();
+    dot.style.left = (e.clientX - r.left) + 'px'; dot.style.top = (e.clientY - r.top) + 'px';
+    out.textContent = 'down ' + n.down + ' · move ' + n.move + ' · up ' + n.up + ' · cancel ' + n.cancel + ' · type ' + (e.pointerType || '?');
+  }
+  pad.addEventListener('pointerdown', function (e) { n.down++; dot.style.opacity = 1; try { pad.setPointerCapture(e.pointerId); } catch (er) {} show(e); });
+  pad.addEventListener('pointermove', function (e) { if (dot.style.opacity === '1') { n.move++; show(e); } });
+  pad.addEventListener('pointerup', function (e) { n.up++; dot.style.opacity = 0; show(e); });
+  pad.addEventListener('pointercancel', function (e) { n.cancel++; dot.style.opacity = 0; show(e); });
+})();
+</script>
+</body>
+</html>

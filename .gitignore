@@ -1,0 +1,12 @@
+# build output
+party/netlify/
+party/preview/
+*.zip
+# installed packages
+node_modules/
+# test screenshots and reports
+tests/ph/
+tests/*.json
+# local secrets, should any ever appear
+.env
+.env.*

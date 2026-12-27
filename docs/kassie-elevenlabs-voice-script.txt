@@ -1,0 +1,766 @@
+KASSIE KANGAROO: VOICE SCRIPT FOR ELEVENLABS
+============================================
+
+WHAT THIS IS
+Every line Kassie says in "Kassie at the Market", plus the Garden crop names and the
+new Collect worlds at the end.
+Right now the Market speaks most lines with the device's built-in robot voice. Once these
+recordings are in, every line uses your ElevenLabs voice. The four Market clips you already
+have, Kassie's hello, "shop again", going to sleep and waking up, stay as they are.
+
+SETTINGS: Text to Speech
+- Voice: the same Kassie voice you used for "Hi! I'm Kassie!" in the other games.
+- Model: Eleven Multilingual v2 or Eleven v3, either works.
+- Stability ~50%, Similarity ~75%, Style ~25%, Speaker boost on, Speed ~0.95.
+- Keep the same voice and settings for every block so the lines match each other.
+
+DELIVERY
+Kassie is a cheerful, warm young kangaroo talking to a 2-to-4-year-old: bright and
+sing-song, smiling, a little slower than normal, very clear words. Excited but never
+shouty. "Hmm, no ... today!" lines are gentle and playful, never disappointed.
+
+HOW TO MAKE THE FILES
+1. Each BLOCK below is ONE generation. Paste everything between the dashed lines, as is,
+   with the blank line between each line. The blank lines make Kassie pause between lines
+   so I can cut the take into separate clips.
+2. Download each result as MP3 and name it exactly as shown, e.g. market-1.mp3.
+3. Upload all the files here. I'll cut them up, check every clip, and put them in the game.
+4. If a take comes out wrong, with a line skipped, doubled or mumbled, just regenerate that block.
+   If a long block keeps misbehaving, split it in two and name them market-3a.mp3 and market-3b.mp3.
+
+
+BLOCK 1 of 7: Kassie's shopping and kitchen lines, 40 lines: save as market-1.mp3
+------------------------------------------------------------
+Let's go shopping!
+
+We need...
+
+and...
+
+Bring it to our cart!
+
+Put the food in our cart!
+
+Let's put it in our cart!
+
+Let's put them in our cart!
+
+Tap the cart to shop again!
+
+Pretty flowers!
+
+We got everything! Let's go cook!
+
+This way!
+
+Let's look over here!
+
+We already have that one!
+
+Next, let's find...
+
+Here it is!
+
+Here they are!
+
+Hooray!
+
+Great job!
+
+Yay!
+
+Oops! We don't need that one.
+
+Mmm!
+
+Yum yum!
+
+Delicious!
+
+Nom nom nom!
+
+Yummy!
+
+Mmm, delicious!
+
+Healthy and yummy!
+
+Great cooking!
+
+Tap the food to put it in the pot!
+
+Tap the food to put it in the pan!
+
+Tap the food to put it in the blender!
+
+Tap the food to put it in the bowl!
+
+Tap the food to put it in the oven!
+
+Tap the food to put it on the board!
+
+Stir, stir, stir!
+
+Sizzle, sizzle!
+
+Whirr! Blend it up!
+
+Mix, mix, mix!
+
+Let's put it together!
+
+Into the oven! Bake, bake, bake!
+------------------------------------------------------------
+
+BLOCK 2 of 7: Food names, said brightly, like spotting each one, 47 lines: save as market-2.mp3
+------------------------------------------------------------
+Apples!
+
+Bananas!
+
+Strawberries!
+
+Blueberries!
+
+Grapes!
+
+Oranges!
+
+Watermelon!
+
+Pineapple!
+
+Pears!
+
+Lemons!
+
+Kiwis!
+
+Avocados!
+
+Carrots!
+
+Broccoli!
+
+Tomatoes!
+
+Cucumbers!
+
+Lettuce!
+
+Corn!
+
+Peas!
+
+Potatoes!
+
+Sweet potatoes!
+
+Red peppers!
+
+Mushrooms!
+
+Onions!
+
+Milk!
+
+Cheese!
+
+Yogurt!
+
+Eggs!
+
+Bread!
+
+Tortillas!
+
+Pasta!
+
+Rice!
+
+Oats!
+
+Chicken!
+
+Fish!
+
+Beans!
+
+Tofu!
+
+Peanut butter!
+
+Hummus!
+
+Peaches!
+
+Cherries!
+
+Mangoes!
+
+Green beans!
+
+Pumpkin!
+
+Butter!
+
+Honey!
+
+Crackers!
+------------------------------------------------------------
+
+BLOCK 3 of 7: Asking the child to find each food, 47 lines: save as market-3.mp3
+------------------------------------------------------------
+Can you find the apples?
+
+Can you find the bananas?
+
+Can you find the strawberries?
+
+Can you find the blueberries?
+
+Can you find the grapes?
+
+Can you find the oranges?
+
+Can you find the watermelon?
+
+Can you find the pineapple?
+
+Can you find the pears?
+
+Can you find the lemons?
+
+Can you find the kiwis?
+
+Can you find the avocados?
+
+Can you find the carrots?
+
+Can you find the broccoli?
+
+Can you find the tomatoes?
+
+Can you find the cucumbers?
+
+Can you find the lettuce?
+
+Can you find the corn?
+
+Can you find the peas?
+
+Can you find the potatoes?
+
+Can you find the sweet potatoes?
+
+Can you find the red peppers?
+
+Can you find the mushrooms?
+
+Can you find the onions?
+
+Can you find the milk?
+
+Can you find the cheese?
+
+Can you find the yogurt?
+
+Can you find the eggs?
+
+Can you find the bread?
+
+Can you find the tortillas?
+
+Can you find the pasta?
+
+Can you find the rice?
+
+Can you find the oats?
+
+Can you find the chicken?
+
+Can you find the fish?
+
+Can you find the beans?
+
+Can you find the tofu?
+
+Can you find the peanut butter?
+
+Can you find the hummus?
+
+Can you find the peaches?
+
+Can you find the cherries?
+
+Can you find the mangoes?
+
+Can you find the green beans?
+
+Can you find the pumpkin?
+
+Can you find the butter?
+
+Can you find the honey?
+
+Can you find the crackers?
+------------------------------------------------------------
+
+BLOCK 4 of 7: Cheering when a food is found, 47 lines: save as market-4.mp3
+------------------------------------------------------------
+You found the apples!
+
+You found the bananas!
+
+You found the strawberries!
+
+You found the blueberries!
+
+You found the grapes!
+
+You found the oranges!
+
+You found the watermelon!
+
+You found the pineapple!
+
+You found the pears!
+
+You found the lemons!
+
+You found the kiwis!
+
+You found the avocados!
+
+You found the carrots!
+
+You found the broccoli!
+
+You found the tomatoes!
+
+You found the cucumbers!
+
+You found the lettuce!
+
+You found the corn!
+
+You found the peas!
+
+You found the potatoes!
+
+You found the sweet potatoes!
+
+You found the red peppers!
+
+You found the mushrooms!
+
+You found the onions!
+
+You found the milk!
+
+You found the cheese!
+
+You found the yogurt!
+
+You found the eggs!
+
+You found the bread!
+
+You found the tortillas!
+
+You found the pasta!
+
+You found the rice!
+
+You found the oats!
+
+You found the chicken!
+
+You found the fish!
+
+You found the beans!
+
+You found the tofu!
+
+You found the peanut butter!
+
+You found the hummus!
+
+You found the peaches!
+
+You found the cherries!
+
+You found the mangoes!
+
+You found the green beans!
+
+You found the pumpkin!
+
+You found the butter!
+
+You found the honey!
+
+You found the crackers!
+------------------------------------------------------------
+
+BLOCK 5 of 7: Gently saying a food isn't on today's list, 47 lines: save as market-5.mp3
+------------------------------------------------------------
+Hmm, no apples today!
+
+Hmm, no bananas today!
+
+Hmm, no strawberries today!
+
+Hmm, no blueberries today!
+
+Hmm, no grapes today!
+
+Hmm, no oranges today!
+
+Hmm, no watermelon today!
+
+Hmm, no pineapple today!
+
+Hmm, no pears today!
+
+Hmm, no lemons today!
+
+Hmm, no kiwis today!
+
+Hmm, no avocados today!
+
+Hmm, no carrots today!
+
+Hmm, no broccoli today!
+
+Hmm, no tomatoes today!
+
+Hmm, no cucumbers today!
+
+Hmm, no lettuce today!
+
+Hmm, no corn today!
+
+Hmm, no peas today!
+
+Hmm, no potatoes today!
+
+Hmm, no sweet potatoes today!
+
+Hmm, no red peppers today!
+
+Hmm, no mushrooms today!
+
+Hmm, no onions today!
+
+Hmm, no milk today!
+
+Hmm, no cheese today!
+
+Hmm, no yogurt today!
+
+Hmm, no eggs today!
+
+Hmm, no bread today!
+
+Hmm, no tortillas today!
+
+Hmm, no pasta today!
+
+Hmm, no rice today!
+
+Hmm, no oats today!
+
+Hmm, no chicken today!
+
+Hmm, no fish today!
+
+Hmm, no beans today!
+
+Hmm, no tofu today!
+
+Hmm, no peanut butter today!
+
+Hmm, no hummus today!
+
+Hmm, no peaches today!
+
+Hmm, no cherries today!
+
+Hmm, no mangoes today!
+
+Hmm, no green beans today!
+
+Hmm, no pumpkin today!
+
+Hmm, no butter today!
+
+Hmm, no honey today!
+
+Hmm, no crackers today!
+------------------------------------------------------------
+
+BLOCK 6 of 7: Starting each recipe, 29 lines: save as market-6.mp3
+------------------------------------------------------------
+Let's make Fruit Salad!
+
+Let's make Veggie Pasta!
+
+Let's make Chicken Veggie Soup!
+
+Let's make Berry Smoothie!
+
+Let's make Apple Oatmeal!
+
+Let's make Bean Tacos!
+
+Let's make Rainbow Salad!
+
+Let's make Veggie Omelet!
+
+Let's make Fish Dinner!
+
+Let's make Veggie Fried Rice!
+
+Let's make Yogurt Parfait!
+
+Let's make Avocado Toast!
+
+Let's make Pizza Toast!
+
+Let's make Banana Pancakes!
+
+Let's make Hummus Wrap!
+
+Let's make Stuffed Sweet Potato!
+
+Let's make Mac and Cheese with Peas!
+
+Let's make Tropical Smoothie!
+
+Let's make Peanut Butter Toast!
+
+Let's make Tofu Stir-Fry!
+
+Let's make Burrito Bowl!
+
+Let's make Broccoli Cheese Potato!
+
+Let's make Fruit Kebabs!
+
+Let's make Fish Tacos!
+
+Let's make Peach Mango Smoothie!
+
+Let's make Pumpkin Muffins!
+
+Let's make Snack Plate!
+
+Let's make Chicken and Green Beans!
+
+Let's make Cherry Honey Oatmeal!
+------------------------------------------------------------
+
+BLOCK 7 of 7: Finishing each recipe, 29 lines: save as market-7.mp3
+------------------------------------------------------------
+Ta-da! Fruit Salad!
+
+Ta-da! Veggie Pasta!
+
+Ta-da! Chicken Veggie Soup!
+
+Ta-da! Berry Smoothie!
+
+Ta-da! Apple Oatmeal!
+
+Ta-da! Bean Tacos!
+
+Ta-da! Rainbow Salad!
+
+Ta-da! Veggie Omelet!
+
+Ta-da! Fish Dinner!
+
+Ta-da! Veggie Fried Rice!
+
+Ta-da! Yogurt Parfait!
+
+Ta-da! Avocado Toast!
+
+Ta-da! Pizza Toast!
+
+Ta-da! Banana Pancakes!
+
+Ta-da! Hummus Wrap!
+
+Ta-da! Stuffed Sweet Potato!
+
+Ta-da! Mac and Cheese with Peas!
+
+Ta-da! Tropical Smoothie!
+
+Ta-da! Peanut Butter Toast!
+
+Ta-da! Tofu Stir-Fry!
+
+Ta-da! Burrito Bowl!
+
+Ta-da! Broccoli Cheese Potato!
+
+Ta-da! Fruit Kebabs!
+
+Ta-da! Fish Tacos!
+
+Ta-da! Peach Mango Smoothie!
+
+Ta-da! Pumpkin Muffins!
+
+Ta-da! Snack Plate!
+
+Ta-da! Chicken and Green Beans!
+
+Ta-da! Cherry Honey Oatmeal!
+------------------------------------------------------------
+
+
+KASSIE IN THE GARDEN: CROP NAMES
+================================
+The Garden now says the crop's name, "Carrot!", whenever that recording is in the game, and
+falls back to the colour, "Orange!", only when it isn't. Upload the files you already made,
+named after the crop: carrot.mp3, tomato.mp3 ... orange.mp3, plus the three new crops:
+watermelon, radish and lavender. If it's easier to redo them all in one go, use this block
+Save it as garden-1.mp3
+------------------------------------------------------------
+Carrot!
+
+Tomato!
+
+Sunflower!
+
+Strawberry!
+
+Peas!
+
+Tulip!
+
+Pumpkin!
+
+Blueberries!
+
+Corn!
+
+Eggplant!
+
+Daisy!
+
+Potato!
+
+Watermelon!
+
+Radish!
+
+Lavender!
+
+Apple!
+
+Orange!
+------------------------------------------------------------
+
+
+KASSIE COLLECTS: THE THREE NEW WORLDS, OPTIONAL
+================================================
+Dino Valley, the Toy Room and Rainbow Sky are new. Until these are recorded, Kassie uses her
+"Hi!" and colour clips there, so these are nice-to-have. One block per world:
+
+BLOCK 1 of 3: dino, 14 lines: save as collect-dino.mp3
+------------------------------------------------------------
+Welcome to Dino Valley! Let's find the dino eggs!
+
+A red egg!
+
+An orange egg!
+
+A yellow egg!
+
+A green egg!
+
+A blue egg!
+
+A purple egg!
+
+A pink egg!
+
+A brown egg!
+
+A black egg!
+
+A white egg!
+
+We found all the eggs! Roar!
+
+A baby dino! Hello, little one!
+
+Look! A flying pterodactyl!
+------------------------------------------------------------
+
+BLOCK 2 of 3: toys, 14 lines: save as collect-toys.mp3
+------------------------------------------------------------
+Welcome to the Toy Room! Let's find the spinning tops!
+
+A red top!
+
+An orange top!
+
+A yellow top!
+
+A green top!
+
+A blue top!
+
+A purple top!
+
+A pink top!
+
+A brown top!
+
+A black top!
+
+A white top!
+
+We found all the tops! Time to play!
+
+A wind-up mouse! Squeak, squeak!
+
+Whoosh! A paper airplane!
+------------------------------------------------------------
+
+BLOCK 3 of 3: sky, 14 lines: save as collect-sky.mp3
+------------------------------------------------------------
+Up in the Rainbow Sky! Let's catch the balloons!
+
+A red balloon!
+
+An orange balloon!
+
+A yellow balloon!
+
+A green balloon!
+
+A blue balloon!
+
+A purple balloon!
+
+A pink balloon!
+
+A brown balloon!
+
+A black balloon!
+
+A white balloon!
+
+We caught all the balloons! Hooray!
+
+A happy little cloud!
+
+Look! A kite!
+------------------------------------------------------------
